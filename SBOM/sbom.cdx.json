@@ -1,0 +1,146 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/ebiggers/libdeflate"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "libdeflate",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libdeflate"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.25-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "bd3ba5e73deb2a21a6b57fd1ebe8694ae85469b3d93d6e14c02726bd014ad94e"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "22da6e7c618d4d05c85231f99e59aca554cae6fe4ac67db46a7df802772bbf11"
+        }
+      ],
+      "purl": "pkg:rpm/libdeflate@1.25-1",
+      "type": "library",
+      "version": "1.25-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d11473c1ad4c57d874695e8026865e38b47116bbcb872bfc622ec8f37a86017d"
+        }
+      ],
+      "name": "libdeflate-1.25.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/ebiggers/libdeflate/archive/v1.25/libdeflate-1.25.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libdeflate-1.25.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a2bf4fc128ade5d5e683cf3c345b37adcf22cfc733671015f2f2767e92bb3d25"
+        }
+      ],
+      "name": "libdeflate-mingw-libver.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "libdeflate-mingw-libver.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libdeflate-mingw-libver.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/ebiggers/libdeflate"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "libdeflate",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libdeflate"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.25-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "bd3ba5e73deb2a21a6b57fd1ebe8694ae85469b3d93d6e14c02726bd014ad94e"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "22da6e7c618d4d05c85231f99e59aca554cae6fe4ac67db46a7df802772bbf11"
+        }
+      ],
+      "purl": "pkg:rpm/libdeflate@1.25-1",
+      "type": "library",
+      "version": "1.25-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

@@ -1,0 +1,54 @@
+{
+  "counts": {
+    "patches": 1,
+    "sources": 1,
+    "total": 2
+  },
+  "items": [
+    {
+      "dst_name": "libdeflate-1.25.tar.gz",
+      "gost12": "a28f51fc11b331be75dcf7743202d932ccb9f3d8f2187aca035c1c3ea5390307",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "libdeflate-1.25.tar.gz",
+      "remote_url": "https://github.com/ebiggers/libdeflate/archive/v1.25/libdeflate-1.25.tar.gz",
+      "sha256": "d11473c1ad4c57d874695e8026865e38b47116bbcb872bfc622ec8f37a86017d",
+      "size": 197494,
+      "token": "https://github.com/ebiggers/libdeflate/archive/v1.25/libdeflate-1.25.tar.gz",
+      "wanted": "libdeflate-1.25.tar.gz"
+    },
+    {
+      "dst_name": "libdeflate-mingw-libver.patch",
+      "gost12": "4a6a9c4acef5f4e15b4addc1bcc515e9cd58451692cc7c5a149d3038776bc79d",
+      "index": 0,
+      "kind": "Patch",
+      "pool_path": "libdeflate-mingw-libver.patch",
+      "remote_url": null,
+      "sha256": "a2bf4fc128ade5d5e683cf3c345b37adcf22cfc733671015f2f2767e92bb3d25",
+      "size": 756,
+      "token": "libdeflate-mingw-libver.patch",
+      "wanted": "libdeflate-mingw-libver.patch"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "libdeflate",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.25-1",
+    "name": "libdeflate",
+    "release": "1",
+    "version": "1.25"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "libdeflate.spec",
+    "gost12": "3255f2eaffbe20afe45cf2d1d813529ed382083860acf8b9489f2dbcb8dc5c9c",
+    "preprocessed_sha256": "d1aad641d796b71cdc5a48cd0e57d8ab62b1fac780fb9e0483453bf915433946",
+    "sha256": "bd3ba5e73deb2a21a6b57fd1ebe8694ae85469b3d93d6e14c02726bd014ad94e"
+  }
+}
